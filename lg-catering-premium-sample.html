@@ -1,0 +1,96 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG Catering - Sample Concept</title>
+<meta name="description" content="LG Catering Dallas. Charcuterie and grazing tables for corporate and private events.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0908;color:#f7efe3;font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
+.wm{position:fixed;inset:0;display:grid;place-items:center;font:700 17vw Arial;color:rgba(232,180,90,.07);transform:rotate(-18deg);pointer-events:none;z-index:50}
+header{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:rgba(11,9,8,.82);backdrop-filter:blur(12px);border-bottom:1px solid #e8b45a33}
+.brand{display:flex;gap:12px;align-items:center}.brand img{width:52px;height:52px;border-radius:50%;border:1px solid #e8b45a}
+.brand b{font-family:Georgia,serif;font-size:22px;letter-spacing:.04em}.brand span{display:block;font-size:10px;letter-spacing:.24em;color:#e8b45a;text-transform:uppercase}
+nav a{color:#f7efe3;text-decoration:none;margin-left:22px;font-size:12px;letter-spacing:.18em;text-transform:uppercase}nav a:hover{color:#e8b45a}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:130px 6vw 70px;background:radial-gradient(circle at 50% 18%,#e8b45a33,transparent 34%),radial-gradient(circle at 85% 80%,#7a2d1233,transparent 36%),linear-gradient(160deg,#17100c,#0b0908 60%)}
+.hero img.logo{width:min(230px,58vw);border-radius:50%;border:2px solid #e8b45a;box-shadow:0 24px 70px #000c}
+.k{letter-spacing:.34em;color:#e8b45a;font-size:12px;text-transform:uppercase;margin-top:28px}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(46px,9vw,104px);line-height:.98;margin:16px auto;max-width:980px}h1 i{color:#e8b45a}
+.sub{max-width:680px;margin:0 auto;color:#e9d9c3;font-size:18px;line-height:1.65}
+.btn{display:inline-block;margin:26px 8px 0;background:#e8b45a;color:#17100c;padding:16px 30px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn.ghost{background:transparent;color:#e8b45a;border:1px solid #e8b45a}
+.marquee{border-block:1px solid #e8b45a44;padding:16px 0;overflow:hidden;white-space:nowrap;color:#e8b45a;letter-spacing:.28em;text-transform:uppercase;font-size:12px}
+.marquee div{display:inline-block;animation:slide 26s linear infinite}@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:84px 6vw}.wrap{max-width:1180px;margin:auto}
+h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(36px,6vw,64px);margin:10px 0 18px}h2 i{color:#e8b45a}
+.lead{color:#e9d9c3;line-height:1.7;max-width:720px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:36px}
+.card{background:linear-gradient(160deg,#1d1510,#120d0a);border:1px solid #e8b45a2e;border-radius:24px;padding:28px;transition:.35s}
+.card:hover{transform:translateY(-6px);border-color:#e8b45a88}.card .n{color:#e8b45a;font-family:Georgia,serif;font-size:30px}
+.card h3{font-family:Georgia,serif;font-size:24px;margin:12px 0}.card p{color:#dcc9ae;line-height:1.65}
+.gallery{background:#f7efe3;color:#17100c}.gallery .lead{color:#5b4636}
+.embeds{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:36px;align-items:start}
+.embed{background:#fff;border-radius:22px;padding:14px;box-shadow:0 18px 45px #0002}.embed p{font-weight:700;margin:4px 4px 12px}
+.embed iframe{width:100%;height:560px;border:0;border-radius:14px;background:#eee}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:34px}
+.step{border-top:2px solid #e8b45a;padding-top:18px}.step b{font-family:Georgia,serif;font-size:22px}.step p{color:#dcc9ae;line-height:1.65}
+.quote{text-align:center;background:radial-gradient(circle at 50% 0,#e8b45a2b,transparent 42%),#120d0a}
+form{max-width:620px;margin:30px auto 0;text-align:left}input,select,textarea{width:100%;padding:16px;margin:7px 0;border-radius:14px;border:1px solid #e8b45a44;background:#1d1510;color:#fff;font-family:Arial}
+footer{padding:34px 6vw;text-align:center;color:#b9a58a;border-top:1px solid #e8b45a2e;line-height:1.8}footer a{color:#e8b45a}
+.reveal{opacity:0;transform:translateY(26px);transition:.8s}.reveal.on{opacity:1;transform:none}
+@media(max-width:700px){nav{display:none}.embed iframe{height:520px}}
+</style></head><body><div class="wm">SAMPLE</div>
+<header><div class="brand"><img src="data:image/jpeg;base64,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" alt="LG Catering logo"><div><b>LG Catering</b><span>Charcuterie + Grazing Tables</span></div></div>
+<nav><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#quote">Request a Quote</a></nav></header>
+
+<main>
+<section class="hero"><div>
+<img class="logo" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/7QCEUGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAGgcAigAYkZCTUQwYTAwMGFiOTAxMDAwMGFhMDIwMDAwNzYwMzAwMDA4MjAzMDAwMDhlMDMwMDAwMDAwNTAwMDBlMzA2MDAwMDNjMDcwMDAwNDgwNzAwMDA1NDA3MDAwMDM5MDkwMDAwAP/bAIQABQYGCwgLCwsLCw0LCwsNDg4NDQ4ODw0ODg4NDxAQEBEREBAQEA8TEhMPEBETFBQTERMWFhYTFhUVFhkWGRYWEgEFBQUKBwoICQkICwgKCAsKCgkJCgoMCQoJCgkMDQsKCwsKCw0MCwsICwsMDAwNDQwMDQoLCg0MDQ0MExQTExOc/8IAEQgAlgCWAwEiAAIRAQMRAf/EAIQAAQEAAgMBAQAAAAAAAAAAAAAHAQUDBAYCCBAAAQICBAkGCQ0AAAAAAAAAAQACAxEEEiExBRMUIjAyQWGRQFFgcbHRBhAVM0JygcHhIzQ1Q1JTYnODkqGz8BEBAAEDAgQFAwUAAAAAAAAAAREAITFBUTBhcYEQkaGx8CBA0VBgweHx/9oADAMBAAIAAwAAAAGMgAAAAAAAAWaM2YjIAAAAAAAAFmjNmIyAADPNw/oc/PfHz8AAAAAs0ZsxGQAAP0D+fr8QLYe68YdvScPvTwAAAFmjNmIyAABZY1Zjhj9dkQztKMSRy8QAAs0ZsxGQAAclyhnIfoOI+y7h4O1R+kkPwAACzRmzEZAA7PW2Bx8W36pw9bc9o849Hg8zj3/gTAAFmjNmIyDk2+k+jdfOlG6+dT8m4xqBs+XTjZ8unybb51eABZozZiMgAAAAAAAAWaM2YjKzMYjKzMoyszCMrMyjKzMIyswjKzMoyszCMrMyjNmGf//aAAgBAQABBQLoni3ItI5FgF5dR3vLjyHwf+bqFRokVeTY6fDdDOmwCZUaj0FlHhUimRI6BkmU8xoGmwXnUbwkfbyHA2p4StzlCxKi4FhQ4TpT0gaXKgUd8Oi4ZgZRAbQI7lSKJk4jfR+lBIVdywXhnEqlYNxy8l0kqm0yFDoukhQzEc2EXIsknwSxCaLiUW6WjxBDiMjtaHRQE6LDdFdS21XUttYUwVWRw7QtEy6iyQoqyVZLJCAFkpWTJ0CQyZCBNZKU2jzTqPLoh//aAAgBAwABPwHpJ//aAAgBAgABPwHpJ//aAAgBAQAGPwLonceCtEuRGZJk93YFaSevkR9d3YPFmMc7qFnFebJ6iD71JzS07xLTuJuDndgWU0gVp6kPnndP/XLONmxosaOoeKLCi55a2sxxvvE7dO2H95HkfVArHskoTdkifdyKB+dE/rUI7nDgfj4s+uN7ZFGNjXFtWtcLVZOW/S2CaDi01mxMaBtkLDxbNTba5ucOcjarIL/2lZ5+UPoAzqj8Xcv0W+7TWK88Vi4trNjry34LGUWIHg+hWu6u4rzTus2DisRXDomLDc220S26VrRe4yHtTpejaTsAQ2z5kQZTbeNqs2K0lDfpWPNzXA8CojbSIot3SIc34qHVEiy8/aNafcEYmda6tISsmZm3ssRaAbWNb1lrp8/MnETDSHyEhml4lwCtnWqPaTve6c0XVqk3WTE/q6prS46ELXbL/blrDfatZvFSJGrMc16GdtIMtku9azeK1mqdYK1zeKvGz+VeOKv2mfsktYceiH//2gAIAQEBAT8h/aQTX+k/FZk6hPsRilpwBKsEkX5tNl2W6V9fs3bVwAMqQ64HnQ+OQS8hNcsKMvJ44vATVwBerQZJ7C9zmNLmcUxp9k9hse9IpGEwlqi8EupghK8wyOYk452p+eM+5N1p9uh81B7P2WRpD3bfZqHTvlB8BUD3vYmH1qOjgRMGIy6yVfdJYvpbisQi2BfajcLIwogjM2JzKKZGgmRYBnDPassZ5B5pFIIW2FuIkl0lzdJx/O3G50nRiv8AaVFJe/DR1fUc9L66JF66n2EoZCG8HcTHrWjtO2BKcNOvLiwFwJrEqD1pYQgsqwYmeqBusViEhklOsQmRpBo1mxmE2kck2o3MtyaaX71lh1VqAUjdYbkMXNOKairwyhNquQgKAWoLs3LLZtUtjOAsoKdPIpQBJ15YI+/qUkQu2535Q2ZUqFVh1wITKRGMWJqAJcM3iZTPXWoNCuL5Q6chLCTMu/BICwKC5tWUWEircxbLOSLa1uxk2DRi05/kxXxaL/ipJGYNzAz0ltNWpF7YizDfOyty/j4308qlE6U50heumKzRhhBvPIjHPFTHQZiT89qsov6mMB9JhnahYid0psIgTtZSib62kMUgEWy9n9RmLyfWqxyxy8VXN/rGP1//2gAMAwEAAgADAQAAEDDDDDDDDDCPPPPPPPPPKPPPEPPPPPKPPPPKGPPPKPPPOFLPPPKPPPOHMHPPKPPKNALEPPKPOPFLPKBPKPPPPPPPPPKM8c8c88c8YP/aAAgBAwABPxDpJ//aAAgBAgABPxDpJ//aAAgBAQEBPxD9pIgBVYAuq0lWoS5YvHSQ+xRCMJcSyNJgQ3R6IkrdTEKd0/ZtM3q0c5JK+BXoDjfgeelRyP8AEyPHSyn0IanYPBqENMT8DSxgLfLVoA64RIeSXqIsZvzaQgDTxtkYPi1zSsIsI/8AABB18RTj20HoTwFhOQkgyu2RNvhqODyFYiN53MD0cXnzRPkF8A1/EBEARR5yDzAKNVA0I+kD1UCbg5IUmMt2k8AJ4qkqtpReiV8t/mssJ6CGrv5ELUN/170l+Et0CUzmH30ysq0kAtOqh4mVJ4sSR0JZqehZ0uKW+sAAmm5rgMrASDEaiVHJ3ahuTrUrtmLNW5mWrkMXBREA/ElpreqgM5ukxJOS9RxIjQu2AyglivI9VmEN0bKEgxZwhNNtZQE3bxtUSMkNOqQjbZlCooZG4KVwgB77ui8pA1dld2AQkl9tRvARsOBITCgoKGkk712kyU3ZEDWd+pnNT8ASTS5RuSDadw3trt0iclO7o0LLLPyWL4zJmpDQkvR1hCIF2pOdjQf2Ub3w39Ni7CyZqX+PRBzaGMErLBaNG+aKenCJ5s6xAldKjSfaB2rX2rSAimlOLIVdKWITN8HoXOQ+sQKpYFsFm212fHKHqZ+tFJZ3KWf17//Z" alt="LG Catering - Specializing in Charcuterie and Grazing Tables">
+<div class="k">Dallas, Texas - Luxury Catering</div>
+<h1>A table is not just a table. <i>It is an experience.</i></h1>
+<p class="sub">Handcrafted bites, vibrant fresh spreads and grazing tables curated to bring people together. Corporate events, private celebrations, cocktail hour, churches and birthdays.</p>
+<a class="btn" href="#quote">Request a Quote</a><a class="btn ghost" href="#gallery">See Our Work</a>
+</div></section>
+
+<div class="marquee"><div>Charcuterie Boards &nbsp;•&nbsp; Grazing Tables &nbsp;•&nbsp; Corporate Events &nbsp;•&nbsp; Cocktail Hour &nbsp;•&nbsp; Churches &nbsp;•&nbsp; Birthdays &nbsp;•&nbsp; Private Events &nbsp;•&nbsp; Charcuterie Boards &nbsp;•&nbsp; Grazing Tables &nbsp;•&nbsp; Corporate Events &nbsp;•&nbsp; Cocktail Hour &nbsp;•&nbsp; Churches &nbsp;•&nbsp; Birthdays &nbsp;•&nbsp; Private Events &nbsp;•&nbsp;</div></div>
+
+<section id="services"><div class="wrap reveal">
+<div class="k">What We Do</div><h2>Curated moments, <i>served beautifully.</i></h2>
+<p class="lead">From an intimate gathering to a grand celebration, every detail is designed to leave a lasting impression.</p>
+<div class="grid">
+<div class="card"><div class="n">01</div><h3>Grazing Tables</h3><p>Abundant, styled spreads of cheeses, fresh fruit, handcrafted bites and accompaniments, built as the centerpiece of your event.</p></div>
+<div class="card"><div class="n">02</div><h3>Custom Charcuterie Boards</h3><p>Boards made to order for holidays, gifts, meetings and celebrations of every size.</p></div>
+<div class="card"><div class="n">03</div><h3>Corporate + Programs</h3><p>Lunches and refreshments for offices, campuses and program participants, planned around your schedule.</p></div>
+<div class="card"><div class="n">04</div><h3>Private Events</h3><p>Birthdays, cocktail hour, church gatherings and private celebrations with a menu as vast as your imagination.</p></div>
+</div></div></section>
+
+<section class="gallery" id="gallery"><div class="wrap reveal">
+<div class="k">From Our Instagram</div><h2>Real tables. <i>Real occasions.</i></h2>
+<p class="lead">A look at recent LG Catering work, straight from @lgcatering1219.</p>
+<div class="embeds">
+<div class="embed"><p>Grazing table experience</p><iframe loading="lazy" src="https://www.instagram.com/p/DWfK6DNloUI/embed" title="LG Catering grazing table on Instagram"></iframe></div>
+<div class="embed"><p>Partner lunch, Dallas</p><iframe loading="lazy" src="https://www.instagram.com/p/DW1s59HFjdF/embed" title="LG Catering partner lunch on Instagram"></iframe></div>
+<div class="embed"><p>Holiday charcuterie</p><iframe loading="lazy" src="https://www.instagram.com/p/DgZ3bn5Biq6/embed" title="LG Catering holiday charcuterie on Instagram"></iframe></div>
+</div></div></section>
+
+<section><div class="wrap reveal">
+<div class="k">How It Works</div><h2>Easy from inquiry <i>to final plate.</i></h2>
+<div class="steps">
+<div class="step"><b>1. Tell us the occasion</b><p>Date, guest count, location and the feel you want for the table.</p></div>
+<div class="step"><b>2. We curate the spread</b><p>A menu and presentation designed around your guests and your event.</p></div>
+<div class="step"><b>3. You enjoy the moment</b><p>We set a table your guests gather around, photograph and remember.</p></div>
+</div></div></section>
+
+<section class="quote" id="quote"><div class="wrap reveal">
+<div class="k">Ready To Elevate Your Event?</div><h2>Let us create something <i>unforgettable.</i></h2>
+<p class="lead" style="margin:auto">Call <a href="tel:+12149427762" style="color:#e8b45a">214-942-7762</a> or send your event details below.</p>
+<form action="mailto:LGCatering1219@gmail.com" method="post" enctype="text/plain">
+<input name="name" placeholder="Your name" required><input name="email" type="email" placeholder="Email" required>
+<select name="event"><option>Event type</option><option>Corporate</option><option>Private event</option><option>Cocktail hour</option><option>Church</option><option>Birthday</option><option>Custom board</option></select>
+<input name="date" type="date" aria-label="Event date"><input name="guests" placeholder="Guest count">
+<textarea name="details" rows="4" placeholder="Location, menu ideas, anything we should know"></textarea>
+<button class="btn" type="submit" style="border:0;cursor:pointer">Send Inquiry</button></form>
+</div></section>
+</main>
+<footer>LG Catering - Dallas, Texas<br><a href="tel:+12149427762">214-942-7762</a> - <a href="mailto:LGCatering1219@gmail.com">LGCatering1219@gmail.com</a> - <a href="https://www.instagram.com/lgcatering1219/">@lgcatering1219</a><br>
+Sample concept prepared by My Business Alternatives. Not the business live website.</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script></body></html>
