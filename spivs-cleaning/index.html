@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spiv's Professional Cleaning Services - Sample Concept</title>
+<meta name="description" content="Sample website concept for Spiv's Professional Cleaning Services, Houston and surrounding areas.">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Verdana,Geneva,sans-serif;color:#123;background:#f4fbfb;line-height:1.6}
+.watermark{position:fixed;inset:-20%;z-index:60;pointer-events:none;display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;transform:rotate(-24deg);opacity:.13}
+.watermark span{font-size:64px;font-weight:900;letter-spacing:.18em;color:#075985;padding:70px 90px}
+.samplebar{background:#4c1d95;color:#fff;text-align:center;padding:9px 16px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;gap:18px;padding:14px 5vw;box-shadow:0 4px 24px rgba(8,80,110,.12)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#083344}
+.mark{width:58px;height:58px;flex:0 0 58px}
+.brand b{font-family:Georgia,serif;font-size:24px;line-height:1.05;display:block}.brand small{letter-spacing:.16em;text-transform:uppercase;color:#0e7490;font-weight:700;font-size:10px}
+.links{display:flex;gap:22px;align-items:center}.links a{color:#164e63;text-decoration:none;font-weight:700;font-size:14px}
+.btn{display:inline-block;background:linear-gradient(135deg,#16a34a,#0891b2);color:#fff!important;padding:14px 24px;border-radius:999px;text-decoration:none;font-weight:900;box-shadow:0 10px 24px rgba(8,145,178,.28);border:0;cursor:pointer;font-size:15px}
+.btn.alt{background:#fff;color:#075985!important;border:2px solid #a5f3fc}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 88% 12%,rgba(168,85,247,.55),transparent 34%),radial-gradient(circle at 8% 90%,rgba(34,197,94,.5),transparent 38%),linear-gradient(135deg,#082f49,#0e7490 58%,#155e75);color:#fff;padding:84px 5vw 96px}
+.bubble{position:absolute;border:2px solid rgba(255,255,255,.35);background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.75),rgba(255,255,255,.04) 55%);border-radius:50%}
+.hero-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;position:relative}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:#a5f3fc;font-weight:900;font-size:12px}
+h1{font-family:Georgia,serif;font-size:clamp(44px,7vw,82px);line-height:.98;margin:16px 0}h1 em{color:#86efac;font-style:normal}
+.hero p{font-size:19px;color:#e0f2fe;max-width:650px}.badges{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0}.badge{border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.12);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.note-card{background:#fff;color:#334155;border-radius:8px;padding:30px;transform:rotate(2deg);box-shadow:0 28px 60px rgba(0,0,0,.32);position:relative}
+.note-card:before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:28px;background:rgba(253,224,71,.75);transform:translateX(-50%) rotate(-2deg)}
+.note-card h2{font-family:Georgia,serif;color:#4c1d95;margin:4px 0 14px;font-size:30px}
+.todo{list-style:none;padding:0;margin:0}.todo li{padding:9px 0;border-bottom:1px dashed #cbd5e1}.todo li:before{content:"\2713";color:#16a34a;font-weight:900;margin-right:12px}
+.note-card .big{font-family:Georgia,serif;font-size:24px;color:#075985;margin:18px 0 0}
+.marquee{background:#dcfce7;color:#14532d;overflow:hidden;white-space:nowrap;padding:14px 0;font-weight:900;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
+.marquee div{display:inline-block;animation:scroll 26s linear infinite}@keyframes scroll{to{transform:translateX(-50%)}}
+section{padding:82px 5vw}.wrap{max-width:1180px;margin:auto}
+h2.title{font-family:Georgia,serif;font-size:clamp(34px,5vw,54px);line-height:1.05;color:#083344;margin:10px 0 16px}
+.lede{color:#475569;font-size:18px;max-width:760px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:40px}
+.card{background:#fff;border-radius:22px;padding:28px;box-shadow:0 14px 36px rgba(8,80,110,.10);border-top:6px solid #22c55e}
+.card:nth-child(2n){border-color:#06b6d4}.card:nth-child(3n){border-color:#a855f7}
+.icon{font-size:34px}.card h3{font-family:Georgia,serif;color:#0c4a6e;margin:12px 0 8px;font-size:23px}.card p{color:#64748b;margin:0;font-size:15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.panel{background:linear-gradient(145deg,#ecfeff,#f0fdf4);border-radius:30px;padding:42px}
+.steps{display:grid;gap:18px}.step{display:flex;gap:18px;background:#fff;border-radius:18px;padding:22px;box-shadow:0 10px 28px rgba(8,80,110,.09)}
+.num{width:46px;height:46px;flex:0 0 46px;border-radius:50%;background:#4c1d95;color:#fff;display:grid;place-items:center;font-weight:900;font-size:20px}
+.step h3{margin:2px 0 4px;color:#083344}.step p{margin:0;color:#64748b}
+.dark{background:#082f49;color:#fff}.dark h2.title{color:#fff}.dark .lede{color:#bae6fd}
+.embeds{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:38px}
+.embed{background:#fff;border-radius:22px;padding:16px;color:#334155}.embed iframe{width:100%;height:560px;border:0;border-radius:14px;background:#f8fafc}
+.embed a{color:#0369a1;font-weight:700}
+form{background:#fff;border-radius:28px;padding:38px;box-shadow:0 22px 50px rgba(8,80,110,.14);display:grid;grid-template-columns:1fr 1fr;gap:18px}
+label{font-weight:700;color:#164e63;font-size:14px}input,select,textarea{width:100%;margin-top:7px;padding:14px;border:2px solid #cffafe;border-radius:12px;font:inherit;background:#f8fafc}
+.full{grid-column:1/-1}.small{font-size:13px;color:#64748b}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:36px}.contact div{background:#fff;border-radius:20px;padding:26px;box-shadow:0 12px 30px rgba(8,80,110,.09)}
+.contact b{color:#075985}.contact a{color:#15803d;font-weight:900;text-decoration:none;word-break:break-word}
+footer{background:#041e2e;color:#bae6fd;padding:48px 5vw;text-align:center}footer b{color:#fff;font-family:Georgia,serif;font-size:24px}
+@media(max-width:900px){.hero-grid,.split,.embeds{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.links a:not(.btn){display:none}.contact{grid-template-columns:1fr}}
+@media(max-width:560px){.grid,form{grid-template-columns:1fr}.brand b{font-size:19px}section{padding:58px 6vw}.hero{padding-top:58px}}
+</style></head><body>
+<div class="watermark" aria-hidden="true"><span>SAMPLE</span><span>SAMPLE</span><span>SAMPLE</span><span>SAMPLE</span><span>SAMPLE</span><span>SAMPLE</span><span>SAMPLE</span><span>SAMPLE</span><span>SAMPLE</span></div>
+<div class="samplebar">Sample concept &middot; Not the live website</div>
+<nav><a class="brand" href="#top" aria-label="Spiv's Professional Cleaning Services">
+<svg class="mark" viewBox="0 0 100 100" role="img" aria-label="House, magnifying glass, spray and bubbles logo mark recreated from Spiv's flyer branding"><circle cx="50" cy="50" r="47" fill="#ecfeff"/><path d="M22 52 L50 27 L78 52" fill="none" stroke="#0369a1" stroke-width="7" stroke-linecap="round"/><path d="M31 48 V75 H69 V48" fill="#dcfce7" stroke="#16a34a" stroke-width="5" stroke-linejoin="round"/><circle cx="57" cy="55" r="15" fill="rgba(165,243,252,.55)" stroke="#7c3aed" stroke-width="6"/><path d="M68 66 L82 80" stroke="#7c3aed" stroke-width="8" stroke-linecap="round"/><circle cx="25" cy="28" r="6" fill="#a5f3fc"/><circle cx="78" cy="24" r="8" fill="#bbf7d0"/><path d="M50 12 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#facc15"/></svg>
+<span><b>Spiv's</b><small>Professional Cleaning Services</small></span></a>
+<div class="links"><a href="#services">Services</a><a href="#how">How it works</a><a href="#facebook">Facebook</a><a href="#quote">Get a quote</a><a class="btn" href="tel:+13468067884">Call or text</a></div></nav>
+
+<header class="hero" id="top">
+<span class="bubble" style="width:130px;height:130px;left:4%;top:12%"></span><span class="bubble" style="width:64px;height:64px;left:46%;top:8%"></span><span class="bubble" style="width:190px;height:190px;right:3%;bottom:4%"></span><span class="bubble" style="width:44px;height:44px;right:34%;bottom:14%"></span>
+<div class="hero-grid"><div>
+<div class="eyebrow">Houston and surrounding areas</div>
+<h1>If it's dirty,<br><em>we clean it!</em></h1>
+<p>Reliable, high quality home and commercial cleaning designed to keep your space fresh, healthy, and stress free. Clean spaces. Happier days.</p>
+<div class="badges"><span class="badge">Black owned and insured</span><span class="badge">Residential and commercial</span><span class="badge">Routine, deep, and move in / out</span></div>
+<div class="cta"><a class="btn" href="#quote">Request a cleaning quote</a><a class="btn alt" href="tel:+13468067884">(346) 806-7884</a></div>
+</div>
+<aside class="note-card"><h2>Your to do list just got shorter.</h2>
+<ul class="todo"><li>Work</li><li>Pick up the kids</li><li>Groceries</li><li>Laundry</li><li>Try to breathe</li><li><strong>Leave the cleaning to Spiv's</strong></li></ul>
+<p class="big">More time for what matters.</p><p class="small">Because you have enough on your plate.</p></aside>
+</div></header>
+
+<div class="marquee"><div>Residential &nbsp;&bull;&nbsp; Commercial &nbsp;&bull;&nbsp; Deep cleaning &nbsp;&bull;&nbsp; Move in / out &nbsp;&bull;&nbsp; Home organization &nbsp;&bull;&nbsp; Hotel deep cleaning &nbsp;&bull;&nbsp; Construction and renovation &nbsp;&bull;&nbsp; Residential &nbsp;&bull;&nbsp; Commercial &nbsp;&bull;&nbsp; Deep cleaning &nbsp;&bull;&nbsp; Move in / out &nbsp;&bull;&nbsp; Home organization &nbsp;&bull;&nbsp; Hotel deep cleaning &nbsp;&bull;&nbsp; Construction and renovation &nbsp;&bull;&nbsp;</div></div>
+
+<section id="services"><div class="wrap">
+<div class="eyebrow" style="color:#7c3aed">Services</div><h2 class="title">One team for the everyday clean and the big reset.</h2>
+<p class="lede">From routine cleanings to deep cleans and move in / move out services, every job is tailored to your specific needs.</p>
+<div class="grid">
+<article class="card"><div class="icon">&#127968;</div><h3>Residential Cleaning</h3><p>Routine home cleaning that keeps kitchens, bathrooms, bedrooms, and living spaces fresh.</p></article>
+<article class="card"><div class="icon">&#10024;</div><h3>Deep Cleaning</h3><p>A detailed reset for the places everyday cleaning misses, room by room.</p></article>
+<article class="card"><div class="icon">&#128230;</div><h3>Move In / Move Out</h3><p>Start fresh in a new place, or leave the last one ready for its next chapter.</p></article>
+<article class="card"><div class="icon">&#127970;</div><h3>Commercial Cleaning</h3><p>Offices, restaurants, retail, and medical facilities, cleaned on your schedule.</p></article>
+<article class="card"><div class="icon">&#129514;</div><h3>Home Organization</h3><p>Decluttering and organizing help that makes a clean home easier to keep.</p></article>
+<article class="card"><div class="icon">&#128719;</div><h3>Hotel Deep Cleaning</h3><p>Deep cleaning support for hospitality spaces and guest ready rooms.</p></article>
+<article class="card"><div class="icon">&#128679;</div><h3>Construction and Renovation</h3><p>Post project cleaning that clears the dust and gets the space ready to use.</p></article>
+<article class="card"><div class="icon">&#129309;</div><h3>Hoarder Cleaning</h3><p>Patient, respectful help for homes that need a careful, judgment free reset.</p></article>
+</div></div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap split">
+<div class="panel"><div class="eyebrow" style="color:#7c3aed">Where clean meets comfort</div>
+<h2 class="title">A clean home. A better life.</h2>
+<p class="lede">Spiv's brings a thorough, reliable, and trustworthy team to homes and businesses across Houston and surrounding areas, with safe, effective products and proven methods.</p>
+<div class="badges"><span class="badge" style="background:#fff;border-color:#a5f3fc">Thorough and reliable</span><span class="badge" style="background:#fff;border-color:#bbf7d0">Professional team</span><span class="badge" style="background:#fff;border-color:#ddd6fe">Black owned and insured</span></div></div>
+<div class="steps">
+<div class="step"><div class="num">1</div><div><h3>Tell us about the space</h3><p>Home or business, size, condition, and the kind of clean you need.</p></div></div>
+<div class="step"><div class="num">2</div><div><h3>Pick your rhythm</h3><p>One time, weekly, biweekly, or multiple visits per week.</p></div></div>
+<div class="step"><div class="num">3</div><div><h3>Come home to clean</h3><p>Enjoy a spotless space without the hassle, every time.</p></div></div>
+</div></div></section>
+
+<section class="dark" id="facebook"><div class="wrap">
+<div class="eyebrow">From our Facebook</div><h2 class="title">See Spiv's in the community.</h2>
+<p class="lede">Real posts from Spiv's Professional Cleaning Service on Facebook. If a post does not load in this sample, use the link under it to open it directly.</p>
+<div class="embeds">
+<div class="embed"><iframe title="Spiv's Professional Cleaning Service Facebook post, October 2026" loading="lazy" src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F1806407209635196%2Fpermalink%2F4692339637708591%2F&amp;show_text=true&amp;width=500"></iframe><p><a href="https://www.facebook.com/groups/1806407209635196/permalink/4692339637708591/" target="_blank" rel="noopener">Open this Facebook post</a></p></div>
+<div class="embed"><iframe title="Spiv's Professional Cleaning Service Facebook post, June 2026" loading="lazy" src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F1806407209635196%2Fpermalink%2F4559752404300649%2F&amp;show_text=true&amp;width=500"></iframe><p><a href="https://www.facebook.com/groups/1806407209635196/permalink/4559752404300649/" target="_blank" rel="noopener">Open this Facebook post</a></p></div>
+</div>
+<p style="margin-top:26px">Also find Spiv's on <a style="color:#86efac;font-weight:900" href="https://www.thumbtack.com/tx/houston/house-cleaning/spivs-pro-cleaning-services/service/571530777927540742" target="_blank" rel="noopener">Thumbtack</a>.</p>
+</div></section>
+
+<section id="quote"><div class="wrap split" style="align-items:start">
+<div><div class="eyebrow" style="color:#7c3aed">Get a quote</div><h2 class="title">Ready for a sparkling clean?</h2>
+<p class="lede">Tell Spiv's what needs cleaning and how often. This sample form opens your email app addressed to the business, so nothing is submitted from this page.</p>
+<div class="contact" style="grid-template-columns:1fr">
+<div><b>Call or text</b><br><a href="tel:+13468067884">(346) 806-7884</a></div>
+<div><b>Email</b><br><a href="mailto:spivproclean@gmail.com">spivproclean@gmail.com</a></div>
+<div><b>Service area</b><br>Houston and surrounding areas</div>
+</div></div>
+<form id="quoteForm">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Service needed<select name="service"><option>Residential cleaning</option><option>Deep cleaning</option><option>Move in / move out</option><option>Commercial cleaning</option><option>Home organization</option><option>Hotel deep cleaning</option><option>Construction or renovation cleaning</option><option>Hoarder cleaning</option></select></label>
+<label>Property type<select name="property"><option>Home</option><option>Apartment</option><option>Office</option><option>Restaurant</option><option>Retail</option><option>Medical facility</option><option>Other</option></select></label>
+<label>How often<select name="frequency"><option>One time cleaning</option><option>Weekly</option><option>Biweekly</option><option>Multiple per week</option></select></label>
+<label>ZIP code<input name="zip" inputmode="numeric" autocomplete="postal-code"></label>
+<label class="full">Tell us about the space<textarea name="details" rows="5" placeholder="Bedrooms, bathrooms, pets, priorities, preferred dates"></textarea></label>
+<div class="full"><button class="btn" type="submit">Email my quote request</button>
+<p class="small">Sample form. It opens your email app with your answers filled in. Review before sending.</p></div>
+</form></div></section>
+
+<footer><b>Spiv's Professional Cleaning Services</b><p>Houston and surrounding areas &middot; (346) 806-7884 &middot; spivproclean@gmail.com</p>
+<p>If it's dirty, we clean it! &middot; Clean spaces, happier days.</p>
+<p class="small" style="color:#7dd3fc">Sample concept prepared by My Business Alternatives. This is not the live website of Spiv's Professional Cleaning Services.</p></footer>
+<script>
+document.getElementById('quoteForm').addEventListener('submit',function(e){e.preventDefault();var f=new FormData(this);
+var lines=['Name: '+(f.get('name')||''),'Phone: '+(f.get('phone')||''),'Service: '+f.get('service'),'Property type: '+f.get('property'),'Frequency: '+f.get('frequency'),'ZIP: '+(f.get('zip')||''),'','Details: '+(f.get('details')||'')];
+window.location.href='mailto:spivproclean@gmail.com?subject='+encodeURIComponent('Cleaning quote request')+'&body='+encodeURIComponent(lines.join('\n'));});
+</script></body></html>
